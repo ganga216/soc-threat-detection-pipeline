@@ -1,0 +1,72 @@
+
+===========================
+INCIDENT REPORT
+===========================
+
+Source IP: 192.168.1.10
+
+Failed Attempts: 5
+
+Severity: MEDIUM
+
+Anomaly Score: 60/100
+
+Possible Threat:
+Brute-force authentication attempt
+
+MITRE ATT&CK:
+T1110 - Brute Force
+
+Recommended Action:
+Monitor activity
+
+===========================
+
+
+===========================
+INCIDENT REPORT
+===========================
+
+Source IP: 192.168.1.15
+
+Failed Attempts: 1
+
+Severity: LOW
+
+Anomaly Score: 20/100
+
+Possible Threat:
+Brute-force authentication attempt
+
+MITRE ATT&CK:
+T1110 - Brute Force
+
+Recommended Action:
+Monitor activity
+
+===========================
+
+
+===========================
+INCIDENT REPORT
+===========================
+
+Source IP: 192.168.1.25
+
+Failed Attempts: 8
+
+Severity: HIGH
+
+Anomaly Score: 90/100
+
+Possible Threat:
+Brute-force authentication attempt
+
+MITRE ATT&CK:
+T1110 - Brute Force
+
+Recommended Action:
+Investigate source IP and consider blocking
+
+===========================
+
