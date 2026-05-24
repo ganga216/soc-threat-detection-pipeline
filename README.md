@@ -125,7 +125,7 @@ soc-threat-detection-pipeline/
 ├── sample_logs.txt
 ├── alerts.txt
 ├── README.md
-└── screenshots/
+
 ```
 
 ---
